@@ -4,7 +4,7 @@ IT Operations engineer (3+ years) transitioning into cybersecurity, targeting SO
 BE in Electrical & Electronics Engineering. Applying to Georgia Tech's Online MS in Cybersecurity.
 
 ## Currently working on
-- TryHackMe: Pre Security path ([your profile link])
+- TryHackMe: Pre Security path (https://tryhackme.com/p/kiran.gowda)
 - CompTIA Security+ (target: January 2027)
 - CS50P: Python programming
 
